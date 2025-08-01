@@ -1,0 +1,34 @@
+{
+  "name": "devconnect",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node examples/basic-server.js",
+    "dev": "node examples/basic-server.js",
+    "advanced": "node examples/advanced-server.js",
+    "rest-api": "node examples/rest-api-example.js",
+    "mongodb": "node examples/mongodb-example.js",
+    "app": "node models/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/safwana2/DevConnect.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/safwana2/DevConnect/issues"
+  },
+  "homepage": "https://github.com/safwana2/DevConnect#readme",
+  "description": "",
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "boostrap": "^2.0.0",
+    "dotenv": "^17.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mongodb": "^6.18.0",
+    "mongoose": "^8.17.0"
+  }
+}

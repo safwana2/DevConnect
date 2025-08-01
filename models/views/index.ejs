@@ -1,0 +1,27 @@
+<div class="row">
+    <div class="col-md-8 offset-md-2">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h2 class="mb-0"><%= title %></h2>
+            </div>
+            <div class="card-body">
+                <h4 class="card-title">Welcome to DevConnect!</h4>
+                <p class="card-text"><%= message %></p>
+                
+                <% if (locals.user) { %>
+                    <div class="alert alert-info">
+                        <h5>User Information:</h5>
+                        <p><strong>Name:</strong> <%= user.name %></p>
+                        <p><strong>Email:</strong> <%= user.email %></p>
+                        <p><strong>Account Created:</strong> <%= user.createdAt.toLocaleDateString() %></p>
+                    </div>
+                <% } %>
+                
+                <div class="mt-4">
+                    <a href="/login" class="btn btn-primary">Back to Login</a>
+                    <a href="/register" class="btn btn-secondary">Register New User</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
